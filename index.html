@@ -8,12 +8,36 @@
   <meta name="theme-color" content="#FAF7F2" />
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="canonical" href="https://lindgren.beauty/" />
+
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="Lindgren Beauty" />
+  <meta name="keywords" content="beauty salon Vesterbro, organic facial Copenhagen, kosmetolog Vesterbro, manicure København, scalp massage Copenhagen, botanical skincare, Lindgren Beauty" />
+
+  <!-- Local geo -->
+  <meta name="geo.region" content="DK-84" />
+  <meta name="geo.placename" content="Vesterbro, København" />
+  <meta name="geo.position" content="55.6680;12.5510" />
+  <meta name="ICBM" content="55.6680, 12.5510" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Lindgren Beauty" />
   <meta property="og:title" content="Lindgren Beauty — Organic beauty salon, Vesterbro" />
   <meta property="og:description" content="Beauty treatments at the pace of your day. A small organic salon in Vesterbro, Copenhagen." />
+  <meta property="og:url" content="https://lindgren.beauty/" />
   <meta property="og:locale" content="en_DK" />
+  <meta property="og:image" content="https://lindgren.beauty/images/salon-room.jpg" />
+  <meta property="og:image:width" content="1216" />
+  <meta property="og:image:height" content="832" />
+  <meta property="og:image:alt" content="A treatment room at Lindgren Beauty with linen, plants and warm light." />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Lindgren Beauty — Organic beauty salon, Vesterbro" />
+  <meta name="twitter:description" content="Beauty treatments at the pace of your day. A small organic salon in Vesterbro, Copenhagen." />
+  <meta name="twitter:image" content="https://lindgren.beauty/images/salon-room.jpg" />
+  <meta name="twitter:image:alt" content="A treatment room at Lindgren Beauty with linen, plants and warm light." />
 
   <!-- Fonts: Fraunces (display) + Hanken Grotesk (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -21,6 +45,64 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "@id": "https://lindgren.beauty/#salon",
+    "name": "Lindgren Beauty",
+    "description": "A small organic beauty salon on a quiet street in Vesterbro, Copenhagen. Two treatment rooms, botanical products from named Nordic and German makers, and unhurried ninety-minute facials.",
+    "slogan": "Beauty treatments at the pace of your day.",
+    "url": "https://lindgren.beauty/",
+    "logo": "https://lindgren.beauty/favicon.svg",
+    "image": [
+      "https://lindgren.beauty/images/salon-room.jpg",
+      "https://lindgren.beauty/images/facial.jpg",
+      "https://lindgren.beauty/images/products.jpg"
+    ],
+    "email": "hej@lindgren.beauty",
+    "telephone": "+45 32 14 22 86",
+    "priceRange": "450–1200 DKK",
+    "currenciesAccepted": "DKK",
+    "paymentAccepted": "Cash, Credit Card, MobilePay",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Saxogade 21, st. tv.",
+      "addressLocality": "København",
+      "addressRegion": "Hovedstaden",
+      "postalCode": "1662",
+      "addressCountry": "DK"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 55.6680,
+      "longitude": 12.5510
+    },
+    "areaServed": { "@type": "City", "name": "Copenhagen" },
+    "founder": { "@type": "Person", "name": "Mette Lindgren", "jobTitle": "Founder" },
+    "sameAs": [ "https://instagram.com/lindgrenbeauty" ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "10:00",
+        "closes": "17:00"
+      }
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Treatments",
+      "itemListElement": [
+        { "@type": "Offer", "priceCurrency": "DKK", "price": "850", "itemOffered": { "@type": "Service", "name": "Linden Facial", "description": "Double cleanse, steam, exfoliation with rosehip enzyme, calendula mask, lymphatic massage." } },
+        { "@type": "Offer", "priceCurrency": "DKK", "price": "650", "itemOffered": { "@type": "Service", "name": "Forest Floor Pedicure", "description": "Birch bark soak, foot file, juniper balm. Polish optional." } },
+        { "@type": "Offer", "priceCurrency": "DKK", "price": "450", "itemOffered": { "@type": "Service", "name": "Slow Manicure", "description": "Cuticle care, hand massage with linden oil, polish or buff." } },
+        { "@type": "Offer", "priceCurrency": "DKK", "price": "500", "itemOffered": { "@type": "Service", "name": "Scalp & Shoulders", "description": "Pressure-point scalp massage with cold-pressed argan, shoulder release." } },
+        { "@type": "Offer", "priceCurrency": "DKK", "price": "1200", "itemOffered": { "@type": "Service", "name": "Deep Quiet", "description": "Facial, then scalp, then a foot soak. The full thing." } }
+      ]
+    }
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -39,6 +121,7 @@
         <a href="#different">Why us</a>
         <a href="#treatments">Treatments</a>
         <a href="#mette">Mette</a>
+        <a href="#faq">FAQ</a>
         <a class="site-nav__cta" href="#book">Book</a>
       </nav>
     </div>
@@ -59,7 +142,7 @@
           </div>
         </div>
         <div class="hero__art reveal" aria-hidden="true">
-          <img src="images/linden-branch.png" alt="" width="832" height="1216" loading="eager" />
+          <img src="images/linden-branch.png" alt="" width="547" height="800" loading="eager" />
         </div>
       </div>
     </section>
@@ -108,7 +191,7 @@
             <p class="section__lead">Prices in kroner. Times are real, not optimistic. Booking opens the conversation; the rest happens in the room.</p>
           </div>
           <figure class="treatments__img reveal">
-            <img src="images/facial.jpg" alt="A client receiving the Linden Facial, eyes closed, a therapist's hands working in cream." width="896" height="1088" loading="lazy" />
+            <img src="images/facial.jpg" alt="A client receiving the Linden Facial, eyes closed, a therapist's hands working in cream." width="980" height="1400" loading="lazy" />
           </figure>
         </div>
 
@@ -166,11 +249,11 @@
       <div class="container">
         <div class="duo">
           <figure class="duo__item reveal">
-            <img src="images/hand-massage.jpg" alt="A slow manicure: a therapist works linden oil into a client's hand at a wooden table." width="1216" height="832" loading="lazy" />
+            <img src="images/hand-massage.jpg" alt="A slow manicure: a therapist works linden oil into a client's hand at a wooden table." width="1400" height="980" loading="lazy" />
             <figcaption>Slow Manicure &mdash; hands, oil, no clock-watching.</figcaption>
           </figure>
           <figure class="duo__item reveal">
-            <img src="images/scalp.jpg" alt="Scalp &amp; Shoulders: a client reclines while a therapist massages the temples." width="896" height="1088" loading="lazy" />
+            <img src="images/scalp.jpg" alt="Scalp &amp; Shoulders: a client reclines while a therapist massages the temples." width="980" height="1400" loading="lazy" />
             <figcaption>Scalp &amp; Shoulders &mdash; pressure points, then quiet.</figcaption>
           </figure>
         </div>
@@ -220,7 +303,7 @@
     <section class="section section--mette" id="mette" aria-labelledby="mette-title">
       <div class="container mette__grid">
         <figure class="mette__img reveal">
-          <img src="images/mette.jpg" alt="Mette Lindgren, founder of Lindgren Beauty, by a window in the salon holding a small amber bottle." width="896" height="1088" loading="lazy" />
+          <img src="images/mette.jpg" alt="Mette Lindgren, founder of Lindgren Beauty, by a window in the salon holding a small amber bottle." width="980" height="1400" loading="lazy" />
           <figcaption>Mette Lindgren, founder</figcaption>
         </figure>
         <div class="mette__text">
@@ -234,6 +317,76 @@
         </div>
         </div>
       </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__grid">
+        <div class="section__intro reveal">
+          <p class="eyebrow">Good to know</p>
+          <h2 id="faq-title">Questions, answered.</h2>
+          <p class="section__lead">If something isn&rsquo;t here, write to us. We&rsquo;d rather give you a real answer than a policy.</p>
+        </div>
+
+        <div class="faq__list">
+          <details class="faq__item reveal">
+            <summary><span class="faq__q">Do I need to book ahead?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__answer"><p>Yes, please. Two rooms fill up quickly. The form below is the easiest way in &mdash; we reply within a business day, often sooner.</p></div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary><span class="faq__q">What does &ldquo;no upsell&rdquo; actually mean?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__answer"><p>You get the treatment you booked and an honest word about your skin. No add-ons pushed at the basin, no products you didn&rsquo;t ask about. If something would genuinely help, we say it once and leave it there.</p></div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary><span class="faq__q">I have sensitive skin. Is that a problem?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__answer"><p>Usually not. We work with botanical, small-batch products and patch-test whenever there&rsquo;s doubt. Note any sensitivities on the booking form and we&rsquo;ll plan the treatment around them.</p></div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary><span class="faq__q">Why are the facials ninety minutes or more?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__answer"><p>Because that&rsquo;s how long a facial takes when it&rsquo;s done properly. We don&rsquo;t stack appointments, so yours is never cut short to free up the room.</p></div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary><span class="faq__q">When are you open?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__answer"><p>Tuesday to Saturday, ten to five. We&rsquo;re closed Sundays and Mondays, and we don&rsquo;t do evenings &mdash; the team needs a real weekend, and evenings belong to other things.</p></div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary><span class="faq__q">How do I find you?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__answer"><p>Saxogade 21 in Vesterbro, ground floor, a few minutes from Enghave Plads metro. Cycling or the metro beats parking around here.</p></div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary><span class="faq__q">What if I need to cancel or reschedule?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__answer"><p>Just let us know at least 24 hours ahead. Things come up; with a little notice we can offer the time to someone else.</p></div>
+          </details>
+
+          <details class="faq__item reveal">
+            <summary><span class="faq__q">Can I buy the products, or get a gift card?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__answer"><p>Both. We keep a small shelf &mdash; including the linden oil we mix in the back room &mdash; and gift cards are a quick email away at hej@lindgren.beauty.</p></div>
+          </details>
+        </div>
+      </div>
+
+      <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Do I need to book ahead?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, please. Two rooms fill up quickly. The booking form is the easiest way in — we reply within a business day, often sooner." } },
+          { "@type": "Question", "name": "What does \"no upsell\" actually mean?", "acceptedAnswer": { "@type": "Answer", "text": "You get the treatment you booked and an honest word about your skin. No add-ons pushed at the basin, no products you didn't ask about. If something would genuinely help, we say it once and leave it there." } },
+          { "@type": "Question", "name": "I have sensitive skin. Is that a problem?", "acceptedAnswer": { "@type": "Answer", "text": "Usually not. We work with botanical, small-batch products and patch-test whenever there's doubt. Note any sensitivities on the booking form and we'll plan the treatment around them." } },
+          { "@type": "Question", "name": "Why are the facials ninety minutes or more?", "acceptedAnswer": { "@type": "Answer", "text": "Because that's how long a facial takes when it's done properly. We don't stack appointments, so yours is never cut short to free up the room." } },
+          { "@type": "Question", "name": "When are you open?", "acceptedAnswer": { "@type": "Answer", "text": "Tuesday to Saturday, ten to five. We're closed Sundays and Mondays, and we don't do evenings — the team needs a real weekend, and evenings belong to other things." } },
+          { "@type": "Question", "name": "How do I find you?", "acceptedAnswer": { "@type": "Answer", "text": "Saxogade 21 in Vesterbro, ground floor, a few minutes from Enghave Plads metro. Cycling or the metro beats parking around here." } },
+          { "@type": "Question", "name": "What if I need to cancel or reschedule?", "acceptedAnswer": { "@type": "Answer", "text": "Just let us know at least 24 hours ahead. Things come up; with a little notice we can offer the time to someone else." } },
+          { "@type": "Question", "name": "Can I buy the products, or get a gift card?", "acceptedAnswer": { "@type": "Answer", "text": "Both. We keep a small shelf — including the linden oil we mix in the back room — and gift cards are a quick email away at hej@lindgren.beauty." } }
+        ]
+      }
+      </script>
     </section>
 
     <!-- BOOKING -->
@@ -334,7 +487,8 @@
         <h2 class="site-footer__h">Elsewhere</h2>
         <p>
           <a href="https://instagram.com/lindgrenbeauty" rel="noopener">@lindgrenbeauty</a><br />
-          <a href="mailto:hej@lindgren.beauty">hej@lindgren.beauty</a>
+          <a href="mailto:hej@lindgren.beauty">hej@lindgren.beauty</a><br />
+          <a href="tel:+4532142286">+45 32 14 22 86</a>
         </p>
       </div>
     </div>
